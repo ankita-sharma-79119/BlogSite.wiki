@@ -1,4 +1,3 @@
-# AWS Code Pipeline Tutorial
 ![Code Pushed in Master Branch](https://github.com/ankita-sharma-79119/BlogSite/assets/69841061/f6dcbd55-aa48-415c-9335-b4fcbf987f2a)
 
 ## IAM
